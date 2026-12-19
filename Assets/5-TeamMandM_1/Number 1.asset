@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be7d3a28d2855564d906ef232c7f79e4, type: 3}
+  m_Name: Number 1
+  m_EditorClassIdentifier: Assembly-CSharp::MandM.BurgerRecipe
+  recipe:
+  - {fileID: 5408149569928413805, guid: b14890b4b5267574d8c1d2bda81ddc3f, type: 3}
+  - {fileID: 6367803920405029468, guid: 8a2bf55b17c3d9a429390f33a654c476, type: 3}
+  - {fileID: 3820024724389855082, guid: 071631b8e3eba5c41828365770b95a16, type: 3}
+  - {fileID: 2459245927040658968, guid: 884644772bbe50044abe7d8308331b9c, type: 3}
+  - {fileID: 1498197474646237007, guid: 14b4a93a8e1dd3f458031b2c9f4e8e86, type: 3}
+  - {fileID: 123776206217572284, guid: cf0222cdec1b1c141af96bab185774aa, type: 3}
+  - {fileID: 5144709842460230088, guid: 93518453878a2e94bac533d3547a7cef, type: 3}
