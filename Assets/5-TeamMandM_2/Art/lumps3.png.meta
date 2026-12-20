@@ -1,0 +1,936 @@
+fileFormatVersion: 2
+guid: a1d9e61a7fe729c4b9ed8f1ef4a43fc4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2037879323120014342
+    second: lumps3_0
+  - first:
+      213: -9203259510110271110
+    second: lumps3_1
+  - first:
+      213: -8048931872055894463
+    second: lumps3_2
+  - first:
+      213: -8412811242267525688
+    second: lumps3_3
+  - first:
+      213: -1490496391188439234
+    second: lumps3_4
+  - first:
+      213: 4268405281080213797
+    second: lumps3_5
+  - first:
+      213: -4690692780213769027
+    second: lumps3_6
+  - first:
+      213: -9042445369418464698
+    second: lumps3_7
+  - first:
+      213: 2660514386773836815
+    second: lumps3_8
+  - first:
+      213: -6261983939463365749
+    second: lumps3_9
+  - first:
+      213: 176344814338906865
+    second: lumps3_10
+  - first:
+      213: 5253663404503617549
+    second: lumps3_11
+  - first:
+      213: 3245353550909358142
+    second: lumps3_12
+  - first:
+      213: -1531865741873543597
+    second: lumps3_13
+  - first:
+      213: -1136877673546950463
+    second: lumps3_14
+  - first:
+      213: -5103969815697648000
+    second: lumps3_15
+  - first:
+      213: 8152363016364651131
+    second: lumps3_16
+  - first:
+      213: -6760676044442452567
+    second: lumps3_17
+  - first:
+      213: 7921433917340938330
+    second: lumps3_18
+  - first:
+      213: 2762941467280904557
+    second: lumps3_19
+  - first:
+      213: -9144923664363852743
+    second: lumps3_20
+  - first:
+      213: -3027794440710803832
+    second: lumps3_21
+  - first:
+      213: -4655985135837724220
+    second: lumps3_22
+  - first:
+      213: 366309369055262014
+    second: lumps3_23
+  - first:
+      213: 3819472152273449509
+    second: lumps3_24
+  - first:
+      213: 5278999689631872098
+    second: lumps3_25
+  - first:
+      213: -6875709104963512259
+    second: lumps3_26
+  - first:
+      213: -4989120178557871969
+    second: lumps3_27
+  - first:
+      213: -7189966480221566015
+    second: lumps3_28
+  - first:
+      213: -6460481246371299896
+    second: lumps3_29
+  - first:
+      213: -8130519080282427406
+    second: lumps3_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 118
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lumps3_0
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 835
+        width: 54
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6049ead7270084c10800000000000000
+      internalID: 2037879323120014342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumps3_1
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 824
+        width: 106
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a79442c8c34774080800000000000000
+      internalID: -9203259510110271110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumps3_2
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 833
+        width: 162
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ed9c08b137c4090800000000000000
+      internalID: -8048931872055894463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumps3_3
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 872
+        width: 63
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd3b368fb0bf3b80800000000000000
+      internalID: -8412811242267525688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumps3_4
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 729
+        width: 139
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3f1630ed61b05be0800000000000000
+      internalID: -1490496391188439234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumps3_5
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 625
+        width: 221
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5210038fcfb6c3b30800000000000000
+      internalID: 4268405281080213797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumps3_6
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 717
+        width: 140
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbc6edcc4cf47eeb0800000000000000
+      internalID: -4690692780213769027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumps3_7
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 794
+        width: 58
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 642cfee68d7c28280800000000000000
+      internalID: -9042445369418464698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumps3_8
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 535
+        width: 123
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f04887f1dbb0ce420800000000000000
+      internalID: 2660514386773836815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumps3_9
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 612
+        width: 61
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8bb513d8c6f819a0800000000000000
+      internalID: -6261983939463365749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumps3_10
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 488
+        width: 126
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa17a0aca0827200800000000000000
+      internalID: 176344814338906865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumps3_11
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 606
+        width: 79
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0058e20803c8e840800000000000000
+      internalID: 5253663404503617549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumps3_12
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 611
+        width: 165
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3041842cdfc90d20800000000000000
+      internalID: 3245353550909358142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumps3_13
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 489
+        width: 156
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35689045938bdbae0800000000000000
+      internalID: -1531865741873543597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumps3_14
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 605
+        width: 163
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c8592387cff830f0800000000000000
+      internalID: -1136877673546950463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumps3_15
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 546
+        width: 46
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 086960f9e7e0b29b0800000000000000
+      internalID: -5103969815697648000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumps3_16
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 569
+        width: 47
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b72727668f2032170800000000000000
+      internalID: 8152363016364651131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumps3_17
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 504
+        width: 84
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9adb38905f04d22a0800000000000000
+      internalID: -6760676044442452567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumps3_18
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 495
+        width: 96
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5076d2ad269eed60800000000000000
+      internalID: 7921433917340938330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumps3_19
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 473
+        width: 51
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d61997430a0f75620800000000000000
+      internalID: 2762941467280904557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumps3_20
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 440
+        width: 85
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93c678f0164b61180800000000000000
+      internalID: -9144923664363852743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumps3_21
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 455
+        width: 42
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ea7848ffc1bf5d0800000000000000
+      internalID: -3027794440710803832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumps3_22
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 494
+        width: 65
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c1c4eaff2e926fb0800000000000000
+      internalID: -4655985135837724220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumps3_23
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 389
+        width: 131
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35bf6c2e64651500800000000000000
+      internalID: 366309369055262014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumps3_24
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 384
+        width: 150
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52271c1afad710530800000000000000
+      internalID: 3819472152273449509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumps3_25
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 442
+        width: 39
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 264b7e59f36c24940800000000000000
+      internalID: 5278999689631872098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumps3_26
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 304
+        width: 129
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d381bb38ff29490a0800000000000000
+      internalID: -6875709104963512259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumps3_27
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 313
+        width: 55
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f98135f81a513cab0800000000000000
+      internalID: -4989120178557871969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumps3_28
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 254
+        width: 191
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb8d6f849b183c90800000000000000
+      internalID: -7189966480221566015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumps3_29
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 301
+        width: 56
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd37f71982c756a0800000000000000
+      internalID: -6460481246371299896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lumps3_30
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 313
+        width: 104
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ffea3c49f79a2f80800000000000000
+      internalID: -8130519080282427406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      lumps3_0: 2037879323120014342
+      lumps3_1: -9203259510110271110
+      lumps3_10: 176344814338906865
+      lumps3_11: 5253663404503617549
+      lumps3_12: 3245353550909358142
+      lumps3_13: -1531865741873543597
+      lumps3_14: -1136877673546950463
+      lumps3_15: -5103969815697648000
+      lumps3_16: 8152363016364651131
+      lumps3_17: -6760676044442452567
+      lumps3_18: 7921433917340938330
+      lumps3_19: 2762941467280904557
+      lumps3_2: -8048931872055894463
+      lumps3_20: -9144923664363852743
+      lumps3_21: -3027794440710803832
+      lumps3_22: -4655985135837724220
+      lumps3_23: 366309369055262014
+      lumps3_24: 3819472152273449509
+      lumps3_25: 5278999689631872098
+      lumps3_26: -6875709104963512259
+      lumps3_27: -4989120178557871969
+      lumps3_28: -7189966480221566015
+      lumps3_29: -6460481246371299896
+      lumps3_3: -8412811242267525688
+      lumps3_30: -8130519080282427406
+      lumps3_4: -1490496391188439234
+      lumps3_5: 4268405281080213797
+      lumps3_6: -4690692780213769027
+      lumps3_7: -9042445369418464698
+      lumps3_8: 2660514386773836815
+      lumps3_9: -6261983939463365749
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

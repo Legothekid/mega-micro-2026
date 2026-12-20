@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MinigameDefinition
   sceneName: 5-WASDWhisk
   gameTime: 15000
-  instruction: Whisk
+  instruction: 
   title: WASD Whisk
   creditsText: 
   minigameScreenshot: {fileID: 0}

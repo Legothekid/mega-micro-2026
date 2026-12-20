@@ -1,6 +1,7 @@
-using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Events;
+using UnityEngine.LowLevelPhysics;
 
 namespace MandM
 {
@@ -27,30 +28,44 @@ namespace MandM
         // END OF STATIC VARIABLES
 
         [Tooltip("If a rotation is completed in less than this amount of time, " +
-            "the player is stunned momentarily")]
+            "the player loses batter")]
         [SerializeField] private float oneRotationTime = 0.5f;
         [SerializeField] private int totalRotations = 7;
-        [SerializeField] private float wrongInputStun = 0.25f;
+        [SerializeField] private int maxMistakes = 5;
 
         [HideInInspector] public byte nextCode;
+        [HideInInspector] public UnityEvent correctInput;
+        [HideInInspector] public UnityEvent<float> stunnedFor;
 
         private int remainingPresses;
-        private bool stunned = false;
+        private float remainingMistakes;
         private float timer = 0.0f;
         private List<float> timestamps = new List<float>();
+
+        public float Timer { get => timer; }
+        public float GetProgress() { return (1f - remainingPresses / (totalRotations * 4f)); }
+        public float MistakeRatio { get => 1f * remainingMistakes / maxMistakes; }
+
+        public float GetTimestamp(int indexFromEnd)
+        {
+            if (indexFromEnd <= 0) 
+                throw new System.ArgumentException("indexFromEnd must be greater than 0");
+            if (indexFromEnd > timestamps.Count)
+                return 0f;
+            return timestamps[^indexFromEnd];
+        }
 
         private void Start()
         {
             //nextCode = (byte) Random.Range(0, 4);
             nextCode = 0;
-            Debug.Log("Press " + NumToCode(nextCode));
             remainingPresses = totalRotations * 4;
+            remainingMistakes = maxMistakes;
         }
 
         private void Update()
         {
             timer += Time.deltaTime;
-            if (stunned) { return; }
 
             bool flag = false;
             for (byte i = 0; i < 4; i++)
@@ -60,7 +75,8 @@ namespace MandM
                     if (i != nextCode)
                     {
                         // Incorrect character pressed
-                        StartCoroutine(Stun(wrongInputStun));
+                        stunnedFor.Invoke(0.2f);
+                        remainingMistakes -= 0.33f;
                     } else
                     {
                         // Correct character pressed
@@ -74,33 +90,33 @@ namespace MandM
                             float rotStarted = timestamps[^4];
                             if (timer - rotStarted < oneRotationTime)
                             {
-                                // Stun player for the difference
-                                StartCoroutine(Stun(2 * (timer - rotStarted)));
+                                stunnedFor.Invoke(timer - rotStarted);
+                                remainingMistakes--;
                             }
                         }
                     }
                 }
             }
 
+            if (!WhiskAudio.Instance.whiskSound.isPlaying) WhiskAudio.Instance.whiskSound.Play();
+
             if (flag)
             {
                 nextCode = (byte) ((nextCode + 1) % 4);
-                Debug.Log("Press " + NumToCode(nextCode));
+                correctInput?.Invoke();
             }
-            if (remainingPresses <= 0)
+
+            if (remainingMistakes <= 0)
+            {
+                Managers.MinigamesManager.DeclareCurrentMinigameLost();
+                WhiskAudio.Instance.bg.Stop();
+                Managers.MinigamesManager.EndCurrentMinigame();
+            } else if (remainingPresses <= 0)
             {
                 Managers.MinigamesManager.DeclareCurrentMinigameWon();
+                WhiskAudio.Instance.bg.Stop();
                 Managers.MinigamesManager.EndCurrentMinigame();
             }
-        }
-
-        private IEnumerator Stun(float duration)
-        {
-            Debug.Log("Stunned!");
-            stunned = true;
-            yield return new WaitForSeconds(duration);
-            Debug.Log("Unstunned");
-            stunned = false;
         }
     }
 }
