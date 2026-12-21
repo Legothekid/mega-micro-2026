@@ -16,6 +16,7 @@ namespace MandM
             {
                 lastMistakeRatio = whisk.MistakeRatio;
                 toReduce.localScale = ((1f - floor) * whisk.MistakeRatio + floor) * Vector3.one;
+                if (whisk.MistakeRatio <= 0) toReduce.gameObject.SetActive(false);
             }
         }
     }

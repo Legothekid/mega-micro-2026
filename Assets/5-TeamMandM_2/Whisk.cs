@@ -1,7 +1,7 @@
+using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
-using UnityEngine.LowLevelPhysics;
 
 namespace MandM
 {
@@ -23,6 +23,13 @@ namespace MandM
                 default: throw new System.ArgumentException("Value " + num +
                             " is not valid; must be 0, 1, 2, or 3");
             }
+        }
+
+        private static IEnumerator EndGameAfter(float delay)
+        {
+            yield return new WaitForSeconds(delay);
+            if (WhiskAudio.Instance.bg.isPlaying) WhiskAudio.Instance.bg.Stop();
+            Managers.MinigamesManager.EndCurrentMinigame();
         }
 
         // END OF STATIC VARIABLES
@@ -109,13 +116,13 @@ namespace MandM
             if (remainingMistakes <= 0)
             {
                 Managers.MinigamesManager.DeclareCurrentMinigameLost();
-                WhiskAudio.Instance.bg.Stop();
-                Managers.MinigamesManager.EndCurrentMinigame();
+                stunnedFor?.Invoke(3f);
+                StartCoroutine(EndGameAfter(1.5f));
+                this.enabled = false;
             } else if (remainingPresses <= 0)
             {
                 Managers.MinigamesManager.DeclareCurrentMinigameWon();
-                WhiskAudio.Instance.bg.Stop();
-                Managers.MinigamesManager.EndCurrentMinigame();
+                StartCoroutine(EndGameAfter(0f));
             }
         }
     }
