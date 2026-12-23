@@ -2775,6 +2775,11 @@ MonoBehaviour:
   selectorCell: {fileID: 793527130}
   gameEndDelay: 1
   order: {fileID: 811303202}
+  maus: {fileID: 972805700}
+  happyMaus: {fileID: 1731740254332426525, guid: 8e7225b9fb0f8b943b83caf2b144e7bd,
+    type: 3}
+  sadMaus: {fileID: -7564146946461811461, guid: 260b6dba1110ca54ea4a3eb48b008c50,
+    type: 3}
 --- !u!114 &1222102036
 MonoBehaviour:
   m_ObjectHideFlags: 0

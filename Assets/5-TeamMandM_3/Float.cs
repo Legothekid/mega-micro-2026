@@ -32,9 +32,6 @@ namespace MandM
             float archimedesScale = ratioSubmerged / breakEven;
             float archimedesForce = -forceGravity * archimedesScale;
             rb.AddForceY(archimedesForce);
-
-            Debug.Log(otherTop + "\n" + distFromCenterToOtherTop + "\n" + radius + "\n"
-                + distSubmerged + "\n" + ratioSubmerged + "\n" + archimedesScale + "\n" + archimedesForce);
         }
     }
 }
