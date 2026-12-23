@@ -1308,7 +1308,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 472aa0484c891e942860189370cc714c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MandM.BobaAudio
-  moveClip: {fileID: 8300000, guid: afd3d3527b2b9a149a8637b414d4c30b, type: 3}
+  moveClip: {fileID: 8300000, guid: de7a878be77539247a9319304dbb7084, type: 3}
   selectClip: {fileID: 8300000, guid: 2279aef00c463e7478f4ff690fda7530, type: 3}
   bgClip: {fileID: 8300000, guid: f582c6ffc230b114eb8958385befd2ec, type: 3}
   bgVolume: 0.5
@@ -2129,7 +2129,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MandM.Slider
   selectorCell: {fileID: 2068337660}
   stages:
-  - stageName: Sugar0
+  - stageName: 
     xPos: -116
   - stageName: Sugar25
     xPos: -28
@@ -3600,7 +3600,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MandM.Slider
   selectorCell: {fileID: 1205557654}
   stages:
-  - stageName: Ice0
+  - stageName: 
     xPos: -116
   - stageName: Ice25
     xPos: -28

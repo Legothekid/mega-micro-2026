@@ -13,7 +13,8 @@ namespace MandM
 
         public void Start()
         {
-            BobaManager.Instance.AddItemToProduct(stages[index].stageName);
+            if (!string.IsNullOrEmpty(stages[index].stageName))
+                BobaManager.Instance.AddItemToProduct(stages[index].stageName);
             bar.anchoredPosition = new Vector2(stages[index].xPos, bar.anchoredPosition.y);
         }
 
@@ -25,7 +26,8 @@ namespace MandM
                 SliderIncreased?.Invoke();
                 bar.anchoredPosition = new Vector2(stages[index].xPos, bar.anchoredPosition.y);
 
-                BobaManager.Instance.RemoveItemFromProduct(stages[index - 1].stageName);
+                if (!string.IsNullOrEmpty(stages[index - 1].stageName))
+                    BobaManager.Instance.RemoveItemFromProduct(stages[index - 1].stageName);
                 BobaManager.Instance.AddItemToProduct(stages[index].stageName);
             } else
             {

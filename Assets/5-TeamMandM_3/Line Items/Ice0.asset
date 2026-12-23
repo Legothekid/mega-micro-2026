@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MandM.LineItem
   logoPrefab: {fileID: 2759492497509136484, guid: 00937d8d43bc1f341bd1e4a58caf00f1,
     type: 3}
-  itemName: Ice0
+  itemName: 
   weight: 1

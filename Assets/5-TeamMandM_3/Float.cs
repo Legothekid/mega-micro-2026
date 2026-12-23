@@ -14,7 +14,6 @@ namespace MandM
         private void Awake()
         {
             rb = GetComponent<Rigidbody2D>();
-            Debug.Log(rb.mass * rb.gravityScale * Physics2D.gravity.y);
         }
 
         private void OnTriggerStay2D(Collider2D collision)

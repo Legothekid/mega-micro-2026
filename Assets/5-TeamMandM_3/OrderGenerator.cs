@@ -13,6 +13,7 @@ namespace MandM
         [SerializeField] private float[] localYPositions;
 
         private List<LineItem> finalOrder = new List<LineItem>();
+        private List<string> orderStrings = new List<string>();
 
         private void Awake()
         {
@@ -21,11 +22,15 @@ namespace MandM
             foreach (RandomLineItem rli in possibilitySpace)
             {
                 LineItem resolved = rli.Resolved;
-                if (!(string.IsNullOrWhiteSpace(resolved.itemName) || resolved.logoPrefab == null))
+                if (resolved.logoPrefab != null)
                 {
                     finalOrder.Add(resolved);
+                    if (!string.IsNullOrEmpty(resolved.itemName))
+                        orderStrings.Add(resolved.itemName);
                 }
             }
+
+
         }
 
         private void Start()
@@ -41,10 +46,12 @@ namespace MandM
 
         public bool OrderFilled(List<string> items)
         {
-            if (items.Count != finalOrder.Count) return false;
+            if (items.Count != orderStrings.Count) return false;
+
+            // Compare order
             for (int i = 0; i < items.Count; i++)
             {
-                if (!items[i].Equals(finalOrder[i].itemName)) return false;
+                if (!items[i].Equals(orderStrings[i])) return false;
             }
             return true;
         }

@@ -14,5 +14,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MandM.LineItem
   logoPrefab: {fileID: 7069187292063444938, guid: 48832c2a81f8f8b419bba1d92e61a154,
     type: 3}
-  itemName: Sugar0
+  itemName: 
   weight: 1
