@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e4c994116620a2408e402394b379396, type: 3}
+  m_Name: Ice50
+  m_EditorClassIdentifier: Assembly-CSharp::MandM.LineItem
+  logoPrefab: {fileID: 4119818043795135315, guid: 8fba6c8be4817a84589a810315ea7eb8,
+    type: 3}
+  itemName: Ice50
+  weight: 4

@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e4c994116620a2408e402394b379396, type: 3}
+  m_Name: BobaRegular
+  m_EditorClassIdentifier: Assembly-CSharp::MandM.LineItem
+  logoPrefab: {fileID: 5384513436393553039, guid: 0b6f22da9a18dfe43b1474ffdef00f9b,
+    type: 3}
+  itemName: Boba
+  weight: 6

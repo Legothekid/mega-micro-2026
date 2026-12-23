@@ -16,5 +16,11 @@ MonoBehaviour:
   gameTime: 15000
   instruction: 
   title: WASD Whisk
-  creditsText: 
-  minigameScreenshot: {fileID: 0}
+  creditsText: 'Abraham Hernandez (Legothekid)
+
+    Zhijing Zhou (CircleInStar)
+
+    Audio
+    from Opentracks, Freesound, and Pixabay'
+  minigameScreenshot: {fileID: -7513782440204346711, guid: a817494cacf0f8e4b8be74dada4e1bab,
+    type: 3}

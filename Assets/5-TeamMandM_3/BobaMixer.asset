@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 10b6289b71b71e942a2499ed4eb71c02, type: 3}
+  m_Name: BobaMixer
+  m_EditorClassIdentifier: Assembly-CSharp::MinigameDefinition
+  sceneName: 5-BobaMixer
+  gameTime: 15000
+  instruction: Mix
+  title: Boba Mixer
+  creditsText: 'Abraham Hernandez (Legothekid)
+
+    Zhijing Zhou (CircleInStar)
+
+    Audio
+    from Opentracks, Freesound, and Pixabay '
+  minigameScreenshot: {fileID: -7513782440204346711, guid: a08d39a6dde93834b8d6e77e03a98dc3,
+    type: 3}

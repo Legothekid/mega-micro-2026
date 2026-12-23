@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cce22cb636d4af41b3cd7dd84b9192c, type: 3}
+  m_Name: Tea
+  m_EditorClassIdentifier: Assembly-CSharp::MandM.RandomLineItem
+  lineItems:
+  - {fileID: 11400000, guid: 617bf95042a92f6489a8214cb6595dfd, type: 2}
+  - {fileID: 11400000, guid: 7052a0f9153319e42ae6a8c4f7f98427, type: 2}
+  - {fileID: 11400000, guid: 74f029bc017bee741affe10e86c2a7e0, type: 2}
+  - {fileID: 11400000, guid: 08dcd0611e47f8643bc1c1dde42db27a, type: 2}

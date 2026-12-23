@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2cce22cb636d4af41b3cd7dd84b9192c, type: 3}
+  m_Name: TopLayer
+  m_EditorClassIdentifier: Assembly-CSharp::MandM.RandomLineItem
+  lineItems:
+  - {fileID: 11400000, guid: cd3d5949b8e4bad41aa2e5c48dc777ce, type: 2}
+  - {fileID: 11400000, guid: 77dd3f4741661444faf6e4557d2612e2, type: 2}
+  - {fileID: 11400000, guid: e17eae5d2174d0846b605da4cf4fd8c9, type: 2}
+  - {fileID: 11400000, guid: 63c1c017c26cdd74aa245f5de631d348, type: 2}
